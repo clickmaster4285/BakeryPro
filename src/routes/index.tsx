@@ -1,19 +1,48 @@
 import { createFileRoute } from "@tanstack/react-router";
+import Navbar from "@/components/Navbar";
+import HeroSection from "@/components/HeroSection";
+import AboutSection from "@/components/AboutSection";
+import PainPointsSection from "@/components/PainPointsSection";
+import SolutionSection from "@/components/SolutionSection";
+import FeaturesSection from "@/components/FeaturesSection";
+import ServicesSection from "@/components/ServicesSection";
+import WhyChooseUsSection from "@/components/WhyChooseUsSection";
+import HowItWorksSection from "@/components/HowItWorksSection";
+import CaseStudiesSection from "@/components/CaseStudiesSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import BlogsSection from "@/components/BlogsSection";
+import ContactSection from "@/components/ContactSection";
+import Footer from "@/components/Footer";
 
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "BakeryPro — Freshly Made. Perfectly Managed." },
+      { name: "description", content: "A modern bakery management system designed to simplify operations for bakeries and pastry shops. By Clickmasters." },
+      { property: "og:title", content: "BakeryPro — Bakery Management System" },
+      { property: "og:description", content: "Simplify your bakery operations with our modern management system." },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. For sites with multiple pages (About, Services, Contact, etc.),
-// create separate route files (about.tsx, services.tsx, contact.tsx) — don't put all pages in this file.
-function PlaceholderIndex() {
-  return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
-    </div>
-  );
-}
-
 function Index() {
-  return <PlaceholderIndex />;
+  return (
+    <>
+      <Navbar />
+      <HeroSection />
+      <AboutSection />
+      <PainPointsSection />
+      <SolutionSection />
+      <FeaturesSection />
+      <ServicesSection />
+      <WhyChooseUsSection />
+      <HowItWorksSection />
+      <CaseStudiesSection />
+      <TestimonialsSection />
+      <BlogsSection />
+      <ContactSection />
+      <Footer />
+    </>
+  );
 }
