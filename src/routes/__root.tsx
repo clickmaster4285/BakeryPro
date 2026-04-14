@@ -29,16 +29,37 @@ function NotFoundComponent() {
 export const Route = createRootRoute({
   head: () => ({
     meta: [
+      { name: "theme-color", content: "#3b82f6" },
+      {
+        rel: "icon",
+        href: "/bakery.png",
+      },
+      {
+        rel: "apple-touch-icon",
+        href: "/bakery.png",
+      },
+      {
+        rel: "icon",
+        type: "image/png",
+        sizes: "32x32",
+        href: "/bakery.png",
+      },
+      {
+        rel: "icon",
+        type: "image/png",
+        sizes: "16x16",
+        href: "/bakery.png",
+      },
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+{ title: "BakeryPro" },
+{ name: "description", content: "BakeryPro - Bakery Management System" },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+{ property: "og:title", content: "BakeryPro" },
+{ property: "og:description", content: "BakeryPro - Bakery Management System" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:site", content: "@BakeryPro" },
     ],
     links: [
       {

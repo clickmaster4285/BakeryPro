@@ -16,8 +16,12 @@ import Footer from "@/components/Footer";
 
 export const Route = createFileRoute("/")({
   head: () => ({
+    links: [
+      { rel: "icon", href: "/bakery.png" },
+      { rel: "apple-touch-icon", href: "/bakery.png" },
+    ],
     meta: [
-      { title: "BakeryPro — Freshly Made. Perfectly Managed." },
+      { title: "BakeryPro" },
       { name: "description", content: "A modern bakery management system designed to simplify operations for bakeries and pastry shops. By Clickmasters." },
       { property: "og:title", content: "BakeryPro — Bakery Management System" },
       { property: "og:description", content: "Simplify your bakery operations with our modern management system." },
